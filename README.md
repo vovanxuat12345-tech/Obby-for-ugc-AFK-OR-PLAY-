@@ -26,7 +26,7 @@ local isRejoining = false
 local isBypassing243 = false
 
 local DEFAULT_SETTINGS = {
-    FLY_SPEED = 40,
+    FLY_SPEED = 60,
     CHECKPOINT_FOLDER = Workspace:FindFirstChild("Checkpoints")
 }
 
@@ -550,7 +550,7 @@ do
         rainbowDrawingText = txt
         pcall(function()
             txt.Text = "Tiktok :Chiendo_not_chiendo"
-            txt.Size = 16
+            txt.Size = 25
             txt.Center = true
             txt.Outline = true
             txt.OutlineColor = Color3.fromRGB(0, 0, 0)
